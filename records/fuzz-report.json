@@ -1,0 +1,23 @@
+{
+  "generatedAt": "2026-12-08T17:59:49.111Z",
+  "durationMs": 81431,
+  "node": "v24.19.0",
+  "platform": "linux",
+  "arch": "x64",
+  "corpusCount": 1245,
+  "comparisons": 1245,
+  "splitRuns": 9954,
+  "referenceFailures": 0,
+  "failures": [],
+  "eventSource": {
+    "sampleCount": 220,
+    "matched": 220,
+    "mismatches": 0,
+    "oracleErrors": 0,
+    "timeouts": 0,
+    "durationMs": 6822,
+    "mismatchDetails": [],
+    "oracle": "Node built-in EventSource (undici) via loopback HTTP, --experimental-eventsource"
+  },
+  "ok": true
+}

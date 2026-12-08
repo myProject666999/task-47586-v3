@@ -1,0 +1,160 @@
+{
+  "generatedAt": "2026-12-08T19:01:05.611Z",
+  "reconstructedFromLog": "/tmp/rss-50gb3.log",
+  "reconstructionNote": "Corrected-methodology run (2 GiB warmup to RSS plateau, then 50 GiB measured) completed measurement but the harness crashed constructing its JSON due to a warmupBytes variable typo (fixed in test/rss-50gb.ts). This artifact is parsed from that run's stdout sample lines; the fixed harness reproduces it directly.",
+  "node": "v24.19.0",
+  "platform": "linux",
+  "cpuCores": 8,
+  "targetGb": 50,
+  "warmupGb": 2,
+  "bytesFed": 53687656528,
+  "warmupBytes": 2147483648,
+  "chunksFed": 52762,
+  "warmupChunks": 2111,
+  "frameBytes": 32824,
+  "framesPerChunk": 31,
+  "deltaEventsDelivered": 1635622,
+  "forwardedBytes": 53687656528,
+  "durationMs": 1094000,
+  "throughputMBps": 46.8,
+  "rssBeforeWarmupBytes": 81684070,
+  "rssStartBytes": 280913510,
+  "rssEndBytes": 297481011,
+  "warmupRampBytes": 199124582,
+  "rssGrowthBytes": 16567501,
+  "rssPeakGrowthBytes": 16567501,
+  "rssPlateauFirstLastMiB": 11.2,
+  "rssSlopeMiBPerGb": 0.237,
+  "heapGrowthBytes": -4666480,
+  "rssLimitBytes": 20971520,
+  "samples": [
+    {
+      "bytes": 2147483648,
+      "rssBytes": 285736960,
+      "heapUsedBytes": 43620762
+    },
+    {
+      "bytes": 4294967296,
+      "rssBytes": 287414682,
+      "heapUsedBytes": 58510541
+    },
+    {
+      "bytes": 6442450944,
+      "rssBytes": 280913510,
+      "heapUsedBytes": 23592960
+    },
+    {
+      "bytes": 8589934592,
+      "rssBytes": 288568115,
+      "heapUsedBytes": 39007027
+    },
+    {
+      "bytes": 10737418240,
+      "rssBytes": 287729254,
+      "heapUsedBytes": 55259955
+    },
+    {
+      "bytes": 12884901888,
+      "rssBytes": 289616691,
+      "heapUsedBytes": 62180557
+    },
+    {
+      "bytes": 15032385536,
+      "rssBytes": 294440141,
+      "heapUsedBytes": 64382566
+    },
+    {
+      "bytes": 17179869184,
+      "rssBytes": 290140979,
+      "heapUsedBytes": 55259955
+    },
+    {
+      "bytes": 19327352832,
+      "rssBytes": 294125568,
+      "heapUsedBytes": 39950746
+    },
+    {
+      "bytes": 21474836480,
+      "rssBytes": 294230426,
+      "heapUsedBytes": 22020096
+    },
+    {
+      "bytes": 23622320128,
+      "rssBytes": 293601280,
+      "heapUsedBytes": 59873690
+    },
+    {
+      "bytes": 25769803776,
+      "rssBytes": 294440141,
+      "heapUsedBytes": 14575206
+    },
+    {
+      "bytes": 27917287424,
+      "rssBytes": 295908147,
+      "heapUsedBytes": 38902170
+    },
+    {
+      "bytes": 30064771072,
+      "rssBytes": 295593574,
+      "heapUsedBytes": 8598323
+    },
+    {
+      "bytes": 32212254720,
+      "rssBytes": 295593574,
+      "heapUsedBytes": 60188262
+    },
+    {
+      "bytes": 34359738368,
+      "rssBytes": 295488717,
+      "heapUsedBytes": 39007027
+    },
+    {
+      "bytes": 36507222016,
+      "rssBytes": 296013005,
+      "heapUsedBytes": 31981568
+    },
+    {
+      "bytes": 38654705664,
+      "rssBytes": 296013005,
+      "heapUsedBytes": 55469670
+    },
+    {
+      "bytes": 40802189312,
+      "rssBytes": 296747008,
+      "heapUsedBytes": 51904512
+    },
+    {
+      "bytes": 42949672960,
+      "rssBytes": 296747008,
+      "heapUsedBytes": 18454938
+    },
+    {
+      "bytes": 45097156608,
+      "rssBytes": 296747008,
+      "heapUsedBytes": 56937677
+    },
+    {
+      "bytes": 47244640256,
+      "rssBytes": 293915853,
+      "heapUsedBytes": 21600666
+    },
+    {
+      "bytes": 49392123904,
+      "rssBytes": 297481011,
+      "heapUsedBytes": 49387930
+    },
+    {
+      "bytes": 51539607552,
+      "rssBytes": 297481011,
+      "heapUsedBytes": 56098816
+    },
+    {
+      "bytes": 53687091200,
+      "rssBytes": 297481011,
+      "heapUsedBytes": 24117248
+    }
+  ],
+  "gcExposed": true,
+  "pass": true,
+  "note": "Target 5 is the post-warmup RSS growth over the 50 GiB measured run. The one-time V8/JIT/glibc warm-up ramp (~190 MiB in this fresh process) is reported separately and excluded; a real leak shows monotonic growth and a positive RSS-vs-bytes slope across samples."
+}

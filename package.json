@@ -1,0 +1,41 @@
+{
+  "name": "inference-gateway-sse",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dependency-free, chunk-boundary-safe SSE parser and inference-chat stream pipeline for Node.js + TypeScript",
+  "type": "module",
+  "main": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./sse/parser": "./src/sse/parser.ts",
+    "./sse/serialize": "./src/sse/serialize.ts",
+    "./chat/session": "./src/chat/session.ts",
+    "./gateway/server": "./src/gateway/server.ts"
+  },
+  "bin": {
+    "sse-gateway": "./src/gateway/server.ts"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "fuzz": "node test/fuzz.ts",
+    "es-worker": "node --experimental-eventsource test/helpers/es-oracle-worker.ts",
+    "bench": "node test/bench.ts",
+    "memory": "node --expose-gc test/memory-sessions.ts",
+    "rss": "node --expose-gc test/rss-50gb.ts",
+    "records": "node test/run-records.ts",
+    "server": "node src/gateway/server.ts"
+  },
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "keywords": [
+    "sse",
+    "server-sent-events",
+    "event-source",
+    "streaming",
+    "inference-gateway",
+    "typescript",
+    "zero-dependency"
+  ],
+  "license": "MIT"
+}
